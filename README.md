@@ -18,5 +18,7 @@ The requests library was used to call the API using the JSON format, and the TKi
   <img width="798" height="615" alt="image" src="https://github.com/user-attachments/assets/d6af62d5-b30a-4546-955e-7954c1516901" />
 </p>
 
+*** The test.py file is not necessary; it's just a simpler version of main.py.
+
 
 
